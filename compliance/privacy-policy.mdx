@@ -1,7 +1,86 @@
 ---
-title: "Global Privacy Policy"
+title: "Global Privacy Policy (Version 32.0)"
 sidebarTitle: "Privacy Policy"
-description: "Standards for Personally Identifiable Information (PII) handling under statutory PIPA, CCPA, and GDPR frameworks"
+description: "CONNEX Cloud OS Master Privacy Policy — Zero-Trust Architecture, Google API Limited Use Compliance, and Zero AI Model Training Guarantee"
 ---
 
-All personal data is processed under strict minimal-collection principles, with dedicated regional data tenancy preventing cross-border leakage.
+<Info>
+  **Effective Date:** December 2, 2026 | **Version:** 32.0 | **Canonical Policy:** [https://connex.hybridsphere.io/privacy](https://connex.hybridsphere.io/privacy)
+</Info>
+
+## 1. Scope and Supported Jurisdictional Governance
+
+1.1. **Connex Brothers Consulting Group Inc.** (Delaware File No. 10637579, EIN: 42-2941484, Principal Office: 3450 N Triumph Blvd, Suite 102, Lehi, UT 84043, USA; Official Support: `support@connexbrothers.com`; "Company", "we", "us", or "our") enforces a mathematically verifiable, zero-trust privacy framework across the entire CONNEX Cloud OS platform.
+
+1.2. This Master Privacy Policy establishes strict data processing standards ensuring comprehensive compliance with the **Republic of Korea Personal Information Protection Act (PIPA)** and the **California Consumer Privacy Act (CCPA/CPRA)**, alongside applicable international data protection standards in supported service regions.
+
+---
+
+## 2. Exhaustive Data Taxonomy & 100% Passwordless Collection
+
+### 2.1. Account & Social OIDC Metadata
+- **Mandatory Items:** Contact Email Address (Primary Account ID), Selected Home Data Residency Region (`accounts-kr` in Seoul or `accounts-us` in Iowa), Client IP address, User-Agent, and session security audit trails.
+- **Optional Items:** Display Nickname and Profile Image URL. *Company operates a 100% passwordless platform (zero passwords collected or stored) and never requests sensitive national IDs, birthdates, or phone numbers during social sign-in.*
+
+### 2.2. Cognitive Payloads
+User-submitted prompts, uploaded enterprise documents, VFS virtual workspaces, and synthesized AI agent outputs.
+
+### 2.3. Data Ingestion Channels
+OAuth 2.0 / OIDC federation (Google, Microsoft, Naver, Kakao), 6-digit one-time email verification codes (OTP), profile settings, and automated cloud security audit telemetry.
+
+### 2.4. Google Workspace & Gmail API Data Access, Token Encryption, and Revocation
+
+When you explicitly choose to connect your Google account to enable email productivity workflows within CONNEX, CONNEX incrementally requests authorization via Google OAuth 2.0 for only the minimum Gmail API scopes necessary to perform your requested actions (such as reading messages/threads, staging reply drafts, and organizing mailbox labels).
+
+1. **Purpose-Bound Workspace Execution:** CONNEX accesses Gmail message headers, bodies, attachments, thread metadata, and draft content strictly on your behalf to provide user-initiated inbox triage, search, summarization, and human-in-the-loop ("Draft-First") reply staging within your isolated workspace.
+2. **Cryptographic Token Protection:** OAuth 2.0 access and refresh tokens are never stored in plaintext; they are encrypted at rest using AES-256-GCM envelope encryption via Google Cloud Key Management Service (KMS) / Secret Manager and transmitted exclusively over TLS 1.3.
+3. **Zero Advertising, Sale, or Unauthorized Human Access:** CONNEX never sells, rents, licenses, or transfers Google user data to third parties, data brokers, or advertisers, and never uses Google user data for advertising or creditworthiness profiling. Human personnel do not read Google user data unless you provide affirmative, documented consent for specific support troubleshooting, or as strictly required for security abuse investigation or statutory legal compliance.
+4. **Google API Services User Data Policy (Limited Use Compliance):** CONNEX's use and transfer to any other app of information received from Google APIs will adhere to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
+5. **Instant Revocation & Cryptographic Purge:** You may disconnect your Google account at any time via CONNEX Workspace Settings or directly through [Google Account Permissions](https://myaccount.google.com/permissions). Upon disconnection, CONNEX immediately revokes the associated OAuth tokens and permanently purges synchronized Gmail caches and indexed workspace records for that integration within 24 hours.
+
+---
+
+## 3. Cross-Border Personal Data Transfer Disclosure
+
+- **Recipient Entity:** `Connex Brothers Consulting Group Inc.` (Contact: `support@connexbrothers.com` / `privacy@connexbrothers.com`, 3450 N Triumph Blvd, Suite 102, Lehi, UT 84043, USA) and cloud/AI sub-processor `Google LLC` (Google Cloud Platform / Vertex AI).
+- **Destination Country:** **United States** (For users selecting Republic of Korea `KR` residency, primary profile and workspace records remain isolated in Seoul `asia-northeast3`; encrypted cross-border transmission to the United States occurs strictly for `US`-region accounts and ephemeral real-time inference via Google Cloud Vertex AI Global endpoints over TLS 1.3).
+- **Transferred Items, Method & Retention:** Email address, nickname, optional profile image, and user-initiated AI inference payloads transmitted in real time over TLS 1.3 upon sign-in/use, purged immediately upon account deletion (inference memory wiped immediately after streaming).
+
+---
+
+## 4. Zero-Trust Architecture & Cryptographic Isolation
+
+4.1. **Internal Staff Access Prohibition:** Under no administrative or operational circumstances can Company systems engineers, administrators, or auditors inspect, decrypt, or intercept your raw cognitive prompts or VFS files without explicit user authorization or valid legal warrant.
+
+4.2. All enterprise payloads are defended by TLS 1.3 encryption in transit and AES-256-GCM encryption at rest utilizing Google Cloud KMS customer-managed encryption keys (CMEK).
+
+---
+
+## 5. Permanent AI Training Opt-Out Guarantee
+
+### 5.1. Absolute Zero-Training Guarantee
+Company enforces an absolute, permanent, and irrevocable Zero-Training Policy across all customer workspace data and connected third-party API integrations.
+
+### 5.2. Strict Prohibition on Generalized AI / ML Model Training (Including Google Workspace Data)
+Your enterprise documents, prompts, workspace assets, and all data obtained through Google Workspace APIs / Gmail APIs are NEVER used, retained, or transferred by Connex Brothers Consulting Group Inc. or any sub-processor to train, fine-tune, develop, or improve generalized or non-personalized artificial intelligence (AI) or machine learning (ML) models (whether first-party or third-party foundation models). AI inference runs exclusively on isolated, enterprise-tier cloud endpoints configured with zero data retention for model training.
+
+---
+
+## 6. Ephemeral Memory Lifecycle & Permanent Purge on Deletion
+
+6.1. **Instant Permanent Purge upon Account Termination:** When an enterprise user confirms account deletion (withdrawal), Company executes an immediate, irreversible cryptographic purge of all VFS files, database records, conversation turns, and in-memory caches.
+
+6.2. **Statutory Archive Segregation:** Audit and billing ledger records mandated by applicable commercial statutes are segregated in isolated vaults for their statutory 5-year duration and subsequently destroyed.
+
+---
+
+## 7. Data Subject Access Rights (DSAR) & Data Protection Officer
+
+Users may exercise statutory rights to access, rectify, restrict, withdraw cross-border consent, or purge personal records by contacting our official channels:
+
+- **Operating Corporation:** Connex Brothers Consulting Group Inc.
+- **DPO Directorate:** Privacy & Security Governance Directorate
+- **Official Support Email:** `support@connexbrothers.com`
+- **Official Privacy Inquiries:** `privacy@connexbrothers.com`
+- **Compliance Inquiries:** `compliance@connexbrothers.com`
+- **Postal Office:** 3450 N Triumph Blvd, Suite 102, Lehi, UT 84043, USA
